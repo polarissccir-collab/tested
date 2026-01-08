@@ -124,7 +124,7 @@ nuxt-app/
 - loading states برای بهبود تجربه کاربری
 - error handling جامع
 
-### 🎨 طراحی
+
 - Tailwind CSS برای طراحی سریع
 - CSS variables برای قابلیت تنظیم
 - انیمیشن‌های CSS transitions
